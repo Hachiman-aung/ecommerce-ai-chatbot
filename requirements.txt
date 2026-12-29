@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+psycopg2-binary>=2.9.10
+pgvector>=0.3.6
+sentence-transformers>=3.3.0
+myanmartools>=1.2.1
+python-myanmar>=1.10.0
+httpx>=0.28.0
+pydantic>=2.10.0
+python-dotenv>=1.0.1
+torch>=2.5.0
+python -m app.main
